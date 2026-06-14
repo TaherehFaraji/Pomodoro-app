@@ -1,0 +1,97 @@
+body {
+    background-color: #358597;
+}
+
+.container-fluid {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.card {
+    margin: auto;
+    text-align: center;
+    background-color: #f4a896;
+}
+
+.card-body {
+    margin: auto;
+    color: #212529bf;
+    text-align: center;
+}
+
+#timer {
+    font-size: 5rem;
+    font-weight: bold;
+    margin: 20px 0;
+    color: #161b21;
+}
+
+.btn {
+    background-color: whitesmoke;
+    margin: 3px;
+}
+
+#setting-btn {
+    width: 100%;
+}
+
+.input-group {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 20px;
+}
+
+input {
+    border: none;
+    border-bottom: 3px solid whitesmoke;
+    outline: none;
+    padding: 8px 4px;
+    background: transparent;
+    color: whitesmoke;
+    width: 70%;
+}
+
+input:focus {
+    border-bottom: 4px solid #f4a896;
+}
+
+input::placeholder {
+    color: whitesmoke;
+    opacity: 1;
+}
+
+#add-btn{
+    border-radius: 10px;
+}
+
+.icons {
+    margin-bottom: 10px;
+    display: flex;
+    gap: 16px;
+    align-items: center;
+}
+
+.icon-wrapper {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.icon-item {
+    font-size: 2rem; 
+    line-height: 1;
+}
+
+.badge-indicator {
+    position: absolute;
+    top: -4px;
+    right: -4px;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    display: none; 
+}
