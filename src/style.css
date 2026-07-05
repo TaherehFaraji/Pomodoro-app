@@ -114,3 +114,35 @@ input::placeholder {
     opacity: 1;
     animation: pulse 1s infinite;
 }
+
+.modes-item {
+    display: flex;
+
+}
+
+.form-check-input:checked {
+    background-color: black;
+    border-color: gray;
+}
+
+.form-check-input {
+    background-color: gray;
+}
+
+.form-check-label {
+    margin: 3px;
+    color: black;
+}
+
+.form-check {
+    margin: 3px;
+    align-items: center;
+    background-color: whitesmoke;
+    border: black solid 1px;
+    border-radius: 10px;
+}
+
+body.dark {
+    background: #222;
+    color: #eee;
+}
