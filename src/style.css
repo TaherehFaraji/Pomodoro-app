@@ -63,7 +63,7 @@ input::placeholder {
     opacity: 1;
 }
 
-#add-btn{
+#add-btn {
     border-radius: 10px;
 }
 
@@ -82,7 +82,7 @@ input::placeholder {
 }
 
 .icon-item {
-    font-size: 2rem; 
+    font-size: 3rem;
     line-height: 1;
 }
 
@@ -93,5 +93,24 @@ input::placeholder {
     width: 10px;
     height: 10px;
     border-radius: 50%;
-    display: none; 
+    display: none;
+}
+
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.1);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}
+
+.pulse {
+    opacity: 1;
+    animation: pulse 1s infinite;
 }

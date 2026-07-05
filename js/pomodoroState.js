@@ -56,13 +56,19 @@ export default class PomodoroState extends Pomodoro {
         badgeShort.style.display = 'none';
         badgeLong.style.display = 'none';
 
-
+        document.querySelectorAll('.icon-item').forEach(icon => {
+            icon.classList.remove('pulse');
+        });
+        
         if (mode === 'work') {
             badgeWork.style.display = 'block';
+            document.getElementById('icon-work').classList.add('pulse');
         } else if (mode === 'short') {
             badgeShort.style.display = 'block';
+            document.getElementById('icon-short').classList.add('pulse');
         } else if (mode === 'long') {
             badgeLong.style.display = 'block';
+            document.getElementById('icon-long').classList.add('pulse');
         }
     }
 
