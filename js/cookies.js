@@ -53,24 +53,3 @@ const CookieUtil = {
         this.set(name, "", { expires: new Date(0), path, domain });
     }
 };
-
-faFormCheck.addEventListener("change", () => {
-    if (this.checked) {
-        let lang = 'fa';
-    }
-});
-enFormCheck.addEventListener("change", () => {
-    if (this.checked) {
-        let lang = 'en';
-    }
-});
-const theme = document.getElementById('switchCheckDefault').checked ? 'dark' : 'light';
-CookieUtil.set('lang', lang, { expires: 365 });
-CookieUtil.set('theme', theme, { expires: 365 });
-document.body.classList.toggle('dark', theme === 'dark');
-
-const savedLang = CookieUtil.get('lang') || 'en';
-const savedTheme = CookieUtil.get('theme');
-if (savedTheme === 'dark') {
-    document.body.classList.add('dark');
-}

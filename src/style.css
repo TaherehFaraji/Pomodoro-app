@@ -1,5 +1,5 @@
 body {
-    background-color: #358597;
+    background-color: #8eb69b;
 }
 
 .container-fluid {
@@ -12,12 +12,12 @@ body {
 .card {
     margin: auto;
     text-align: center;
-    background-color: #f4a896;
+    background-color: #235347;
 }
 
 .card-body {
     margin: auto;
-    color: #212529bf;
+    color: #daf1de;
     text-align: center;
 }
 
@@ -25,11 +25,11 @@ body {
     font-size: 5rem;
     font-weight: bold;
     margin: 20px 0;
-    color: #161b21;
+    color: #daf1de;
 }
 
 .btn {
-    background-color: whitesmoke;
+    background-color: #daf1de;
     margin: 3px;
 }
 
@@ -46,20 +46,20 @@ body {
 
 input {
     border: none;
-    border-bottom: 3px solid whitesmoke;
+    border-bottom: 3px solid #daf1de;
     outline: none;
     padding: 8px 4px;
     background: transparent;
-    color: whitesmoke;
+    color: #daf1de;
     width: 70%;
 }
 
 input:focus {
-    border-bottom: 4px solid #f4a896;
+    border-bottom: 4px solid #235347;
 }
 
 input::placeholder {
-    color: whitesmoke;
+    color: #daf1de;
     opacity: 1;
 }
 
@@ -137,12 +137,20 @@ input::placeholder {
 .form-check {
     margin: 3px;
     align-items: center;
-    background-color: whitesmoke;
+    background-color: #daf1de;
     border: black solid 1px;
     border-radius: 10px;
 }
 
 body.dark {
-    background: #222;
-    color: #eee;
+    background: #051f20;
+    color: #daf1de;
+}
+
+body.dark .card {
+    background-color: #163832;
+}
+
+#sessionCount {
+    color: #daf1de;
 }
