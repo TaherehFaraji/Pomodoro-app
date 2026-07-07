@@ -76,6 +76,6 @@ UI.saveBtn.addEventListener("click", () => {
     });
 });
 
-UI.darkmode.addEventListener("change", () => {
+UI.darkmode.addEventListener("click", () => {
     document.body.classList.toggle("dark");
 });

@@ -115,10 +115,6 @@ input::placeholder {
     animation: pulse 1s infinite;
 }
 
-.modes-item {
-    display: flex;
-
-}
 
 .form-check-input:checked {
     background-color: black;
