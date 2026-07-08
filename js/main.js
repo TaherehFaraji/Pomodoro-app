@@ -2,7 +2,11 @@ import PomodoroTimer from "./pomodoroTimer.js";
 import PomodoroState from "./pomodoroState.js";
 import PomodoroSetting from "./pomodoroSetting.js";
 import * as UI from "./pomodoroUI.js";
+import { setLanguage } from "./pomodoroLang.js";
+import { CookieUtil } from "./cookies.js";
 
+// CookieUtil.delete("lang");
+// CookieUtil.delete("theme");
 
 const state = new PomodoroState(25, 5, 15);
 const timer = new PomodoroTimer(state);
@@ -78,4 +82,23 @@ UI.saveBtn.addEventListener("click", () => {
 
 UI.darkmode.addEventListener("click", () => {
     document.body.classList.toggle("dark");
+    const theme = document.getElementById('darkModeBtn').checked ? 'dark' : 'light';
+    CookieUtil.set('theme', theme, { expires: 365 });
 });
+
+
+UI.faLang.addEventListener("click", () => {
+    setLanguage('fa');
+    CookieUtil.set('lang', "fa", { expires: 365 });
+});
+UI.enLang.addEventListener("click", () => {
+    setLanguage('en');
+    CookieUtil.set('lang', "en", { expires: 365 });
+});
+
+const savedLang = CookieUtil.get('lang') || 'en';
+document.getElementById('lang-select').value = savedLang;
+const savedTheme = CookieUtil.get('theme');
+if (savedTheme === 'dark') {
+    document.body.classList.add('dark');
+}

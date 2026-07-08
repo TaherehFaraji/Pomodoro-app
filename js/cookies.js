@@ -1,6 +1,4 @@
-import { faFormCheck, enFormCheck } from "./pomodoroUI";
-
-const CookieUtil = {
+export const CookieUtil = {
     set(name, value, options = {}) {
         let cookieString = encodeURIComponent(name) + "=" + encodeURIComponent(value);
 

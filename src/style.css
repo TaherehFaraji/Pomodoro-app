@@ -1,5 +1,16 @@
+@font-face {
+    font-family: 'Tanha';
+    src: url('./Tanha.woff') format('.woff'),
+        url('./Tanha.woff2') format('.woff'),
+        url('./Farsi-Digits/Tanha-FD.woff') format('.woff'),
+        url('./Farsi-Digits/Tanha-FD.woff2') format('.woff');
+    font-weight: normal;
+    font-style: normal;
+}
+
 body {
     background-color: #8eb69b;
+    font-family: 'Tanha', 'Gill Sans', 'Gill Sans MT', 'Calibri', 'Trebuchet MS', sans-serif;
 }
 
 .container-fluid {
@@ -10,7 +21,6 @@ body {
 }
 
 .card {
-    margin: auto;
     text-align: center;
     background-color: #235347;
 }
@@ -33,15 +43,21 @@ body {
     margin: 3px;
 }
 
-#setting-btn {
-    width: 100%;
+.dropdown-toggle {
+    color: #212529;
+    width: 45%;
+}
+
+#save-btn {
+    margin: 10px;
+    width: 20%;
 }
 
 .input-group {
     display: flex;
     align-items: center;
     gap: 10px;
-    margin: 20px;
+    margin: 10px;
 }
 
 input {
@@ -59,7 +75,7 @@ input:focus {
 }
 
 input::placeholder {
-    color: #daf1de;
+    color: #212529;
     opacity: 1;
 }
 
@@ -147,6 +163,24 @@ body.dark .card {
     background-color: #163832;
 }
 
+body.dark input::placeholder {
+    color: black;
+    opacity: 1;
+}
+
+body.dark #input-value::placeholder {
+    color: #daf1de;
+    opacity: 1;
+}
+
 #sessionCount {
     color: #daf1de;
+    font-size: 1rem;
+}
+
+@media (max-width: 768px) {
+    .container-fluid {
+        flex-direction: column;
+        align-items: center;
+    }
 }

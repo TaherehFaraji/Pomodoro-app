@@ -11,7 +11,7 @@
 
 <body>
     <div class="container-fluid d-flex justify-content-center align-items-center min-vh-100">
-        <div class="row justify-content-center w-100">
+        <div class="row justify-content-center">
             <div class="col-md-5 col-md-11 mb-4">
                 <div class="card">
                     <div class="card-body">
@@ -19,17 +19,17 @@
 
                             <div class="icon-wrapper position-relative">
                                 <i class="bi bi-journal-check icon-item" id="icon-work"></i>
-                                <span class="badge-indicator bg-success" id="badge-work"></span>
+                                <span class="badge-indicator text-bg-warning" id="badge-work"></span>
                             </div>
 
                             <div class="icon-wrapper position-relative">
                                 <i class="bi bi-hourglass-split icon-item" id="icon-short"></i>
-                                <span class="badge-indicator bg-success" id="badge-short"></span>
+                                <span class="badge-indicator text-bg-warning" id="badge-short"></span>
                             </div>
 
                             <div class="icon-wrapper position-relative">
                                 <i class="bi bi-cup-hot icon-item" id="icon-long"></i>
-                                <span class="badge-indicator bg-success" id="badge-long"></span>
+                                <span class="badge-indicator text-bg-warning" id="badge-long"></span>
                             </div>
                         </div>
 
@@ -40,22 +40,22 @@
                         <div class="timer-container">
                             <div id="timer"></div>
                         </div>
+                        <div class="buttons">
+                            <button type="button" class="btn btn-outline-dark" class="rounded-circle"
+                                id="start-btn">start</button>
 
-                        <button type="button" class="btn btn-outline-dark" class="rounded-circle"
-                            id="start-btn">start</button>
+                            <button type="button" class="btn btn-outline-dark" class="rounded-circle"
+                                id="pause-btn">pause</button>
 
-                        <button type="button" class="btn btn-outline-dark" class="rounded-circle"
-                            id="pause-btn">pause</button>
+                            <button type="button" class="btn btn-outline-dark" class="rounded-circle"
+                                id="resume-btn">resume</button>
 
-                        <button type="button" class="btn btn-outline-dark" class="rounded-circle"
-                            id="resume-btn">resume</button>
+                            <button type="button" class="btn btn-outline-dark" class="rounded-circle"
+                                id="reset-btn">reset</button>
 
-                        <button type="button" class="btn btn-outline-dark" class="rounded-circle"
-                            id="reset-btn">reset</button>
-
-                        <button type="button" class="btn btn-outline-dark" class="rounded-circle"
-                            id="skip-btn">skip</button>
-
+                            <button type="button" class="btn btn-outline-dark" class="rounded-circle"
+                                id="skip-btn">skip</button>
+                        </div>
                     </div>
                 </div>
                 <div class="input-group">
@@ -67,10 +67,10 @@
         <div class="col-md-5 col-sm-12 mb-4">
             <div class="card">
                 <div class="card-body">
-                    <button type="button" class="btn btn-outline-dark" class="rounded-circle" id="switchCheckDefault"><i
+                    <button type="button" class="btn btn-outline-dark" class="rounded-circle" id="darkModeBtn"><i
                             class="bi bi-circle-half"></i></button>
                     <div>
-                        <h5>Please enter your arbitrary values :</h5>
+                        <h5 id="firstHeaderSetting">Please enter your arbitrary values :</h5>
                         <div class="input-group mb-3">
                             <div class="row g-2 w-100">
                                 <div class="col-sm">
@@ -85,30 +85,23 @@
                                     <input type="text" class="form-control" placeholder="long break"
                                         id="inputValue-longBreak">
                                 </div>
+                                <button type="button" class="btn btn-outline-dark" id="save-btn">save</button>
                             </div>
-                            <button type="button" class="btn btn-outline-dark" id="save-btn">save</button>
+
                         </div>
-                        <h5>Please choose your language :</h5>
-                        <div class="form-check form-check-inline">
-                            <input class="form-check-input" type="checkbox" id="inlineCheckbox1" value="fa">
-                            <label class="form-check-label" for="inlineCheckbox1">Persion</label>
-                        </div>
-                        <div class="form-check form-check-inline">
-                            <input class="form-check-input" type="checkbox" id="inlineCheckbox2" value="en">
-                            <label class="form-check-label" for="inlineCheckbox2">English</label>
+                        <h5 id="secondHeaderSetting">Please choose your language :</h5>
+                        <div class="dropdown">
+                            <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                                aria-expanded="false" id="dropdown">
+                                Languages
+                            </button>
+                            <ul class="dropdown-menu" id="lang-select">
+                                <li><a class="dropdown-item lang-option" id="en" data-lang="en">English</a></li>
+                                <li><a class="dropdown-item lang-option" id="fa" data-lang="fa">Persion</a></li>
+                            </ul>
                         </div>
                     </div>
                 </div>
-            </div>
-        </div>
-        <div class="offcanvas offcanvas-start" data-bs-backdrop="static" tabindex="-1" id="staticBackdrop"
-            aria-labelledby="staticBackdropLabel">
-            <div class="offcanvas-header">
-                <h5 class="offcanvas-title" id="staticBackdropLabel">settings</h5>
-                <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
-            </div>
-            <div class="offcanvas-body">
-
             </div>
         </div>
     </div>

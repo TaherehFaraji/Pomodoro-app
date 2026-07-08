@@ -1,5 +1,6 @@
 import Pomodoro from "./pomodoro.js";
 import { sessionCount, badgeWork, badgeShort, badgeLong } from './pomodoroUI.js';
+import { setLanguage } from "./pomodoroLang.js";
 
 export default class PomodoroState extends Pomodoro {
     constructor(workSession, shortBreak, longBreak) {
@@ -71,6 +72,4 @@ export default class PomodoroState extends Pomodoro {
             document.getElementById('icon-long').classList.add('pulse');
         }
     }
-
-
 }

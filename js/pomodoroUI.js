@@ -21,6 +21,6 @@ export const newShortBreak = document.getElementById("inputValue-shortBreak");
 export const newLongBreak = document.getElementById("inputValue-longBreak");
 export const saveBtn = document.getElementById("save-btn");
 
-export const faFormCheck = document.getElementById("inlineCheckbox1");
-export const enFormCheck = document.getElementById("inlineCheckbox2");
-export const darkmode = document.getElementById("switchCheckDefault");
+export const faLang = document.getElementById("fa");
+export const enLang = document.getElementById("en");
+export const darkmode = document.getElementById("darkModeBtn");
