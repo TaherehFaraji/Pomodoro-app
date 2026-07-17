@@ -8,7 +8,7 @@ export default class PomodoroState extends Pomodoro {
 
         this.sessionCount = 0;
         this.session = 'work';
-        sessionCount.innerText = `work session count : ${this.sessionCount}`;
+        sessionCount.innerText = `work session count : ${this.sessionCount}`; // TODO: change to 2 span
         this.setActiveMode('work');
     }
 
